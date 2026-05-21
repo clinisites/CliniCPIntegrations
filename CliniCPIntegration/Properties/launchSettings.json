@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "CliniCPIntegration": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7005",
+      "launchBrowser": false
+    }
+  }
+}
